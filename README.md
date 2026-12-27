@@ -1,8 +1,10 @@
 # wifi-drops-99
 
-[![make.fun competition](https://make.fun/badge/competition/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73.svg)](https://make.fun/competition/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
-[![owner](https://img.shields.io/badge/owner-a5044673838--gif-blue)](https://github.com/a5044673838-gif)
-[![repo](https://img.shields.io/badge/repo-wifi--drops--99-green)](https://github.com/a5044673838-gif/wifi-drops-99)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![rank](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/a5044673838-gif/wifi-drops-99/rank.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+[![reward](https://make.fun/badge/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73/a5044673838-gif/wifi-drops-99/reward.svg)](https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73)
+
+Competition: https://make.fun/bounty/u-anhtan7d123-wi-fi-drops-at-99-percent-the-router-s-ba189c73
 
 A one-line excuse from a Wi-Fi router that drops a download at 99%, delivered with deadpan bureaucratic smugness.
 
